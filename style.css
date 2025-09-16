@@ -1,0 +1,27 @@
+body{
+    background-color:black;
+color: white;
+margin: 0%;
+}
+header{
+    font-size: 48px;
+}
+.chamada{
+    display: flex;
+justify-content: center;
+padding-top: 45px;
+padding-bottom: 45px;
+background-color: aquamarine;
+}
+h1{
+    font-size: 50px;
+
+}
+.chamada-texto{
+    margin-right: 5%;
+max-width: 30%;
+}
+
+img{
+    height: 100px;
+}
